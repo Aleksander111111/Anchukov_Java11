@@ -25,18 +25,19 @@ public class Main {
         // Арифметические операции
         System.out.println("Сложение: " + (a + b));
         System.out.println("Вычитание: " + (a - b));
+
         // Проверка деления на ноль
         if (b != 0) {
-            System.out.println("Деление: " + ((double)a / b));
-            System.out.println("Умножение: " + (a * b));
+            System.out.println("Деление: " + ((double) a / b));
         } else {
             System.out.println("Деление невозможно: делитель равен нулю");
-            System.out.println("Умножение: " + (a * b));
         }
+
+        System.out.println("Умножение: " + (a * b));
 
         // Задача 2: Сравнение двух строк
         System.out.println("\nЗадача 2: Введите две строки:");
-        scanner.nextLine();
+        scanner.nextLine(); // Очистка буфера
         System.out.print("Строка a: ");
         String strA = scanner.nextLine();
         System.out.print("Строка b: ");
@@ -49,13 +50,14 @@ public class Main {
         }
 
         // Задача 3: Вывод всех чётных чисел из массива
-        int[] array = {1,2,3,4,5,6,7,8,9,10};
+        int[] array = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
         System.out.println("\nЗадача 3: Чётные числа из массива:");
         for (int num : array) {
             if (num % 2 == 0) {
-                System.out.println(num);
+                System.out.print(num + " ");
             }
         }
+        System.out.println(); // Перенос строки после вывода чисел
 
         scanner.close();
     }
